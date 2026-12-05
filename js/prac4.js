@@ -16,8 +16,7 @@ function peticion() {
         });
 }
 
-// El API regresa urls de via.placeholder.com (servicio que ya no existe).
-// Si la imagen no carga, se usa el mismo color con placehold.co.
+// Si alguna imagen del API no carga, se muestra una imagen de respaldo.
 function imagenRespaldo(urlOriginal) {
     let color = urlOriginal.split("/").pop();
     return "https://placehold.co/150x150/" + color + "/ffffff?text=" + color;
